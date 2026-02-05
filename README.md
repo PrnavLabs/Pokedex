@@ -1,2 +1,2 @@
 # Pokedex
-A personal React.JS Pokedéx styled with FantaCSS
+A personal React.JS Pokedéx styled with JoJoCSS
